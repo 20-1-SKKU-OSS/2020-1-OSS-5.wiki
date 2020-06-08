@@ -49,6 +49,11 @@ Activity # [word_cloud](https://github.com/amueller/word_cloud)
 * README.md에 word_cloud 설치 방법 추가 (5/28)<br>
 * README.md에 프로젝트 기여 방법 구체화 (6/6)<br>
 * 정적페이지 게시물 분류의 필요성으로 Jekyll Theme 변경 (6/7)
+### #4 Plural Issue 해결
+* 원 프로젝트 검색 후 [Issue][issue2] 등록 (5/22)<br>
+* Issue 내 활발한 토론 진행 (~5/30)<br>
+* Plural Issue bug 수정 코드 구현[(click)][pr1] (~6/7)<br>
+* Code Review 및 업로드 [(click)][pr2](6/7)
 
 
 ## 6. 학생별 역할
